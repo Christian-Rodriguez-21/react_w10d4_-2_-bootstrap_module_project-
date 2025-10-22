@@ -1,0 +1,15 @@
+.avatar-120 {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+body { 
+    padding-left: 1rem; padding-right: 1rem; 
+}
+
+
+@media (min-width: 768px) {
+  body { padding-left: 3rem; padding-right: 3rem; }
+}
+
